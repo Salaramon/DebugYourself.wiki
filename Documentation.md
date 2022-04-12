@@ -1,9 +1,7 @@
 
 # Registers
 ## ClassFunctionRegister
-```c++ 
-class ClassFunctionRegisterCreate 
-``` 
+`c++ class ClassFunctionRegisterCreate `
 - Data relation lookup between class type and belonging functions.
 ### Specification
 
