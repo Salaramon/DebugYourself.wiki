@@ -1,7 +1,10 @@
 
 # Registers
 ## ClassFunctionRegister
----c++ class ClassFunctionRegisterCreate --- - Data relation lookup between class type and belonging functions.
+---php 
+class ClassFunctionRegisterCreate 
+---
+ - Data relation lookup between class type and belonging functions.
 ### Specification
 
 ## ObjectVariableRegister
