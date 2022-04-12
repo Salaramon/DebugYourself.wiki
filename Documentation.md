@@ -6,19 +6,22 @@ ClassFunctionRegisterCreate - Data relation lookup between class type and belong
 ```c++
 template<auto... functionPointers>
 class ClassFunctionRegister{
-template<class... Parameters>
-ClassFunctionRegister(Parameters... names);
+    template<class... Parameters>
+    ClassFunctionRegister(Parameters... names);
 };
 ```
 ### Parameters
-**functionPointers...**
 
->List of all function addresses to keep track of in one class.
+`functionPointers...` _List of all function addresses to keep track of in one class._
 
-_names..._
+`names...` _Names of **functionPointers...** in same order. These names will be displayed with the database entry._ If left blank or set to nullptr it will be tagged as #UNNAMED in the entry.
 
->Optional names of **functionPointers...** in same order.
-These names will be displayed with the database entry.
+### Description
+Used to get name
+
+### Errors
+
+
 
 ## ObjectVariableRegister
 ## GlobalFunctionRegister
