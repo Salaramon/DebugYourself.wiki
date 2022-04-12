@@ -14,9 +14,8 @@ ClassFunctionRegister(Parameters... names);
 **functionPointers...**
 > List of all function addresses to keep track of in one class.
 _names..._
-> Optional names of 
-<span style="color:blue">some *blue* text</span>.
-<p style="background-color:Tomato;">Lorem ipsum...</p>
+> Optional names of **functionPointers...** in same order.
+> These names will be displayed with the database entry.
 
 ## ObjectVariableRegister
 ## GlobalFunctionRegister
