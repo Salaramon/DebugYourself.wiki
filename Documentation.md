@@ -2,7 +2,7 @@
 # Registers
 ## ClassFunctionRegister
 ClassFunctionRegisterCreate - Data relation lookup between class type and belonging functions.
-### Specification
+> **Specification**
 ```c++
 template<auto... functionPointers>
 class ClassFunctionRegister{
@@ -10,7 +10,7 @@ class ClassFunctionRegister{
     ClassFunctionRegister(Parameters... names);
 };
 ```
-### Parameters
+> **Parameters**
 
 `functionPointers...` _List of all function addresses to keep track of in one class._
 
